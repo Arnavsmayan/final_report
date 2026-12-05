@@ -1,6 +1,5 @@
 # Agent Eval — Project Semester Report
 
-**Student:** Arnav Jain
 **Roll No.:** 102203979
 **Institute:** Thapar Institute of Engineering and Technology, Patiala
 **Faculty Mentor:** Dr. Anjula Mehto, Assistant Professor
